@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Zynovia Ethical Hacking Academy",
+  "description": "An educational platform for ethical hacking, security awareness, and professional penetration testing tools documentation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
