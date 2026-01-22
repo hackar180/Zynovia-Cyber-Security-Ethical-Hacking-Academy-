@@ -5,8 +5,8 @@ export const ACADEMY_NAME = "Zynovia Cyber Security Ethical Hacking Academy";
 export const TAGLINE = "Darak Web Kuyasa Hackar - DroidGuard Developer Security";
 export const WHATSAPP_LINK = "https://wa.me/8801953913242?text=I'm%20Not%20Hackar%20But%20i%20love%20Hackar";
 export const CALL_NUMBER = "01736428130";
-export const TELEGRAM_LINK = "https://t.me/ZynoviaAcademy"; // Mock link
-export const FB_PAGE = "https://facebook.com/ZynoviaCyberSec"; // Mock link
+export const TELEGRAM_LINK = "https://t.me/Cybarhakar"; // Mock link
+export const FB_PAGE = "https://www.facebook.com/profile.php?id=100065238206578"; // Mock link
 
 // Generates a large list of tools to meet the 300+ requirement
 const generateTools = (): Tool[] => {
